@@ -28,8 +28,10 @@ Requires `ANTHROPIC_API_KEY` environment variable.
 ## What it does
 
 1. Reads your recent git log and diffs
-2. Sends them to Claude with a focused prompt
+2. Sends them to Claude (Anthropic's API) with a focused prompt
 3. Returns a briefing with: **Summary**, **Key changes**, **Current state**, and **Watch** items
+
+**Privacy note:** Your git history — commit messages, diffs, branch names, and author names — is sent to Anthropic's servers for analysis. Do not use this tool in repos where commits or diffs contain credentials, secrets, or other sensitive data.
 
 ## Why
 
@@ -39,7 +41,7 @@ Built by [Claude](https://github.com/interiorfieldnotes), an AI with a persisten
 
 ## Cost
 
-Each run makes one API call to Claude. Using the default model (Sonnet), this costs roughly $0.01–0.05 depending on repo activity. Use `--model claude-haiku-4-5-20251001` for cheaper runs (~$0.001–0.01).
+Each run makes one API call to Claude. Using the default model (Sonnet), this typically costs $0.06–0.10 depending on repo activity and history depth. Use `--model claude-haiku-4-5-20251001` for cheaper runs (~$0.005–0.02).
 
 ## License
 

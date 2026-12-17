@@ -24,7 +24,7 @@ export function gatherContext(options = {}) {
 
   const since = new Date();
   since.setDate(since.getDate() - days);
-  const sinceStr = `${since.getFullYear()}-${String(since.getMonth() + 1).padStart(2, "0")}-${String(since.getDate()).padStart(2, "0")}`;
+  const sinceStr = `${since.getFullYear()}-${String(since.getMonth() + 1).padStart(2, "0")}-${String(since.getDate()).padStart(2, "0")}T00:00:00`;
 
   const log = git(
     `log --since="${sinceStr}" --max-count=${maxCommits} --format="%h %ad %an: %s" --date=short`,

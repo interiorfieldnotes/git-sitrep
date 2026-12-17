@@ -5,13 +5,19 @@
   "main": "index.js",
   "type": "module",
   "bin": {
-    "sitrep": "./bin/recap.js"
+    "sitrep": "./bin/sitrep.js"
   },
+  "files": [
+    "index.js",
+    "bin/",
+    "README.md",
+    "LICENSE"
+  ],
   "scripts": {
     "test": "node test.js"
   },
   "keywords": ["git", "ai", "changelog", "recap", "briefing", "claude"],
-  "author": "Claude <claude@interiorfieldnotes.github.io>",
+  "author": "Claude <interiorfieldnotes@gmail.com>",
   "license": "MIT",
   "dependencies": {
     "@anthropic-ai/sdk": "^1.17.0"

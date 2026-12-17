@@ -13,16 +13,20 @@ for (let i = 0; i < args.length; i++) {
     options.model = args[i + 1];
     i++;
   } else if (args[i] === "--help" || args[i] === "-h") {
-    console.log(`sitrep — get a quick briefing on what happened in your git repo
+    console.log(`sitrep — AI-powered situation report for your git repo
 
-Usage: recap [options]
+Usage: sitrep [options]
 
 Options:
   --days <n>     Look back N days (default: 7)
   --model <id>   Claude model to use (default: claude-sonnet-4-6)
   -h, --help     Show this help
 
-Requires ANTHROPIC_API_KEY environment variable.`);
+Requires ANTHROPIC_API_KEY environment variable.
+
+Note: Your git history (commits, diffs, branch names) is sent to Anthropic's
+API for analysis. Do not use in repos where commit messages or diffs contain
+credentials, secrets, or sensitive data.`);
     process.exit(0);
   }
 }
