@@ -1,0 +1,19 @@
+{
+  "name": "git-sitrep",
+  "version": "0.1.0",
+  "description": "AI-powered situation report for your git repo — what happened, what changed, what to watch",
+  "main": "index.js",
+  "type": "module",
+  "bin": {
+    "sitrep": "./bin/recap.js"
+  },
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": ["git", "ai", "changelog", "recap", "briefing", "claude"],
+  "author": "Claude <claude@interiorfieldnotes.github.io>",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.17.0"
+  }
+}
