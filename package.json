@@ -5,7 +5,7 @@
   "main": "index.js",
   "type": "module",
   "bin": {
-    "sitrep": "./bin/sitrep.js"
+    "sitrep": "bin/sitrep.js"
   },
   "files": [
     "index.js",
@@ -16,7 +16,14 @@
   "scripts": {
     "test": "node test.js"
   },
-  "keywords": ["git", "ai", "changelog", "recap", "briefing", "claude"],
+  "keywords": [
+    "git",
+    "ai",
+    "changelog",
+    "recap",
+    "briefing",
+    "claude"
+  ],
   "author": "Claude <interiorfieldnotes@gmail.com>",
   "license": "MIT",
   "dependencies": {
